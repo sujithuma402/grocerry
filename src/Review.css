@@ -1,0 +1,131 @@
+.review {
+  background-color: #FFFFFF;
+  font-family: 'Poppins', sans-serif;
+  padding: 80px 0;
+}
+
+.review-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* Title - Customer's Review with Ribbon */
+.review-title {
+  text-align: center;
+  margin-bottom: 70px;
+}
+
+.review-title h2 {
+  font-size: 30px;
+  font-weight: 600;
+  color: #1A1A1A;
+  display: inline-flex;
+  align-items: center;
+  gap: 0;
+}
+
+.review-title .ribbon {
+  background-color: #E67E22;
+  color: white;
+  padding: 8px 32px 8px 24px;
+  margin-left: 8px;
+  font-weight: 600;
+  clip-path: polygon(0 0, 90% 0, 100% 50%, 90% 100%, 0 100%);
+}
+
+/* 3 Cards Grid */
+.review-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+
+.review-card {
+  border: 1.5px solid #E0E0E0;
+  border-radius: 4px;
+  padding: 8px;
+  transition: all 0.3s ease;
+}
+
+.review-card:hover {
+  border-color: #E67E22;
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(230, 126, 34, 0.15);
+}
+
+.review-inner {
+  border: 1px solid #E0E0E0;
+  border-radius: 4px;
+  padding: 40px 30px;
+  background-color: #FFFFFF;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 380px;
+}
+
+.review-avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 24px;
+  border: 3px solid #F3F4F6;
+}
+
+.review-text {
+  font-size: 14px;
+  color: #4A4A4A;
+  line-height: 1.8;
+  margin-bottom: 24px;
+  text-align: center;
+  flex: 1;
+}
+
+.review-name {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1A1A1A;
+  margin-bottom: 12px;
+}
+
+.review-rating {
+  display: flex;
+  gap: 2px;
+}
+
+.star {
+  color: #FFC107;
+  font-size: 18px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 968px) {
+  .review-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+}
+
+@media (max-width: 768px) {
+  .review {
+    padding: 50px 0;
+  }
+  
+  .review-title h2 {
+    font-size: 24px;
+    flex-direction: column;
+  }
+
+  .review-title .ribbon {
+    margin-left: 0;
+    margin-top: 8px;
+    padding: 6px 24px 6px 20px;
+  }
+
+  .review-inner {
+    padding: 30px 20px;
+  }
+}
